@@ -1,8 +1,6 @@
 ### Sanath Vengaldas
 
-Software engineer at Uber (Hyderabad). I work on evaluation and observability for production LLM
-agents: traces, an LLM-as-judge harness with calibration and regression gates, and the loop from a
-bad trace to a fix to a regression case.
+Software engineer at Uber (Hyderabad).
 
 **Open source**
 
