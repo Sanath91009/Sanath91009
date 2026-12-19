@@ -13,9 +13,8 @@ Software engineer at Uber (Hyderabad).
 
 **Things I build**
 
-- [annealing-shorts-pipeline](https://github.com/Sanath91009/annealing-shorts-pipeline) — the
-  machinery behind [Annealing AI](https://youtube.com/@annealingai), a daily YouTube Short: research,
-  script, shot design, voice, and an independent reviewer gate before publish. The channel publishes a daily AI-news Short.
+- [Annealing AI](https://youtube.com/@annealingai) — a daily AI-news YouTube Short: research,
+  script, shot design, voice, and an independent reviewer gate before publish.
 - Hikari (private) — a personal agent harness: a lead agent, specialist subagents behind a shared
   board and message bus, a scheduler, per-thread cost accounting and approval gates before anything
   leaves the machine.
